@@ -1,0 +1,10 @@
+# Requirements for Real-Time YOLOv8 project
+# Install a CUDA-enabled `torch` wheel if using GPU: https://pytorch.org/get-started/locally/
+ultralytics>=8.0.0
+opencv-python>=4.7.0
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+
+# Optional: for headless servers without display (no GUI)
+# opencv-python-headless>=4.7.0
